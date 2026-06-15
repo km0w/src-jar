@@ -1,0 +1,41 @@
+/*
+ * Decompiled with CFR 0.152.
+ */
+package com.viaversion.viaversion.api.minecraft.entitydata.types;
+
+import com.viaversion.viaversion.api.minecraft.entitydata.EntityDataType;
+import com.viaversion.viaversion.api.minecraft.entitydata.types.EntityDataTypes;
+import com.viaversion.viaversion.api.type.Type;
+
+public abstract class AbstractEntityDataTypes
+implements EntityDataTypes {
+    private final EntityDataType[] values;
+
+    protected AbstractEntityDataTypes(int values2) {
+        this.values = new EntityDataType[values2];
+    }
+
+    @Override
+    public EntityDataType byId(int id) {
+        return this.values[id];
+    }
+
+    @Override
+    public EntityDataType[] values() {
+        return this.values;
+    }
+
+    protected EntityDataType add(int typeId, Type<?> type) {
+        EntityDataType dataType;
+        if (this.values[typeId] != null) {
+            throw new IllegalArgumentException(AbstractEntityDataTypes.jvmdowngrader$concat$add$1(typeId, String.valueOf(this.values[typeId])));
+        }
+        this.values[typeId] = dataType = EntityDataType.create(typeId, type);
+        return dataType;
+    }
+
+    private static /* synthetic */ String jvmdowngrader$concat$add$1(int n, String string) {
+        return "Entity data type ID " + n + " is already registered as " + string;
+    }
+}
+

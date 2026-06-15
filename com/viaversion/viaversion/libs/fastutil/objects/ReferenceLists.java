@@ -1,0 +1,535 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  com.viaversion.viaversion.libs.fastutil.objects.ReferenceLists$SynchronizedList
+ *  com.viaversion.viaversion.libs.fastutil.objects.ReferenceLists$SynchronizedRandomAccessList
+ *  com.viaversion.viaversion.libs.fastutil.objects.ReferenceLists$UnmodifiableList
+ *  com.viaversion.viaversion.libs.fastutil.objects.ReferenceLists$UnmodifiableRandomAccessList
+ */
+package com.viaversion.viaversion.libs.fastutil.objects;
+
+import com.viaversion.viaversion.libs.fastutil.objects.AbstractReferenceList;
+import com.viaversion.viaversion.libs.fastutil.objects.ObjectIterators;
+import com.viaversion.viaversion.libs.fastutil.objects.ObjectListIterator;
+import com.viaversion.viaversion.libs.fastutil.objects.ObjectSpliterator;
+import com.viaversion.viaversion.libs.fastutil.objects.ObjectSpliterators;
+import com.viaversion.viaversion.libs.fastutil.objects.ReferenceCollections;
+import com.viaversion.viaversion.libs.fastutil.objects.ReferenceList;
+import com.viaversion.viaversion.libs.fastutil.objects.ReferenceLists;
+import java.io.Serializable;
+import java.util.Collection;
+import java.util.Comparator;
+import java.util.List;
+import java.util.ListIterator;
+import java.util.Random;
+import java.util.RandomAccess;
+import java.util.function.Consumer;
+import java.util.function.Predicate;
+import java.util.function.UnaryOperator;
+
+public final class ReferenceLists {
+    public static final EmptyList EMPTY_LIST = new EmptyList();
+
+    private ReferenceLists() {
+    }
+
+    public static <K> ReferenceList<K> shuffle(ReferenceList<K> l, Random random) {
+        int i2 = l.size();
+        while (i2-- != 0) {
+            int p = random.nextInt(i2 + 1);
+            Object t = l.get(i2);
+            l.set(i2, l.get(p));
+            l.set(p, t);
+        }
+        return l;
+    }
+
+    public static <K> ReferenceList<K> emptyList() {
+        return EMPTY_LIST;
+    }
+
+    public static <K> ReferenceList<K> singleton(K element) {
+        return new Singleton<K>(element);
+    }
+
+    public static <K> ReferenceList<K> synchronize(ReferenceList<K> l) {
+        return l instanceof RandomAccess ? new SynchronizedRandomAccessList(l) : new SynchronizedList(l);
+    }
+
+    public static <K> ReferenceList<K> synchronize(ReferenceList<K> l, Object sync) {
+        return l instanceof RandomAccess ? new SynchronizedRandomAccessList(l, sync) : new SynchronizedList(l, sync);
+    }
+
+    public static <K> ReferenceList<K> unmodifiable(ReferenceList<? extends K> l) {
+        return l instanceof RandomAccess ? new UnmodifiableRandomAccessList(l) : new UnmodifiableList(l);
+    }
+
+    public static class EmptyList<K>
+    extends ReferenceCollections.EmptyCollection<K>
+    implements ReferenceList<K>,
+    RandomAccess,
+    Serializable,
+    Cloneable {
+        private static final long serialVersionUID = -7046029254386353129L;
+
+        protected EmptyList() {
+        }
+
+        @Override
+        public K get(int i2) {
+            throw new IndexOutOfBoundsException();
+        }
+
+        @Override
+        public boolean remove(Object k) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public K remove(int i2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public void add(int index, K k) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public K set(int index, K k) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public int indexOf(Object k) {
+            return -1;
+        }
+
+        @Override
+        public int lastIndexOf(Object k) {
+            return -1;
+        }
+
+        @Override
+        public boolean addAll(int i2, Collection<? extends K> c2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public void replaceAll(UnaryOperator<K> operator) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public void sort(Comparator<? super K> comparator) {
+        }
+
+        @Override
+        public void unstableSort(Comparator<? super K> comparator) {
+        }
+
+        @Override
+        public ObjectListIterator<K> listIterator() {
+            return ObjectIterators.EMPTY_ITERATOR;
+        }
+
+        @Override
+        public ObjectListIterator<K> iterator() {
+            return ObjectIterators.EMPTY_ITERATOR;
+        }
+
+        @Override
+        public ObjectListIterator<K> listIterator(int i2) {
+            if (i2 == 0) {
+                return ObjectIterators.EMPTY_ITERATOR;
+            }
+            throw new IndexOutOfBoundsException(String.valueOf(i2));
+        }
+
+        @Override
+        public ReferenceList<K> subList(int from, int to) {
+            if (from == 0 && to == 0) {
+                return this;
+            }
+            throw new IndexOutOfBoundsException();
+        }
+
+        @Override
+        public void getElements(int from, Object[] a2, int offset, int length) {
+            if (from == 0 && length == 0 && offset >= 0 && offset <= a2.length) {
+                return;
+            }
+            throw new IndexOutOfBoundsException();
+        }
+
+        @Override
+        public void removeElements(int from, int to) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public void addElements(int index, K[] a2, int offset, int length) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public void addElements(int index, K[] a2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public void setElements(K[] a2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public void setElements(int index, K[] a2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public void setElements(int index, K[] a2, int offset, int length) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public void size(int s) {
+            throw new UnsupportedOperationException();
+        }
+
+        public Object clone() {
+            return EMPTY_LIST;
+        }
+
+        @Override
+        public int hashCode() {
+            return 1;
+        }
+
+        @Override
+        public boolean equals(Object o) {
+            return o instanceof List && ((List)o).isEmpty();
+        }
+
+        @Override
+        public String toString() {
+            return "[]";
+        }
+
+        private Object readResolve() {
+            return EMPTY_LIST;
+        }
+    }
+
+    public static class Singleton<K>
+    extends AbstractReferenceList<K>
+    implements RandomAccess,
+    Serializable,
+    Cloneable {
+        private static final long serialVersionUID = -7046029254386353129L;
+        private final K element;
+
+        protected Singleton(K element) {
+            this.element = element;
+        }
+
+        @Override
+        public K get(int i2) {
+            if (i2 == 0) {
+                return this.element;
+            }
+            throw new IndexOutOfBoundsException();
+        }
+
+        @Override
+        public boolean remove(Object k) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public K remove(int i2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public boolean contains(Object k) {
+            return k == this.element;
+        }
+
+        @Override
+        public int indexOf(Object k) {
+            return k == this.element ? 0 : -1;
+        }
+
+        @Override
+        public Object[] toArray() {
+            return new Object[]{this.element};
+        }
+
+        @Override
+        public ObjectListIterator<K> listIterator() {
+            return ObjectIterators.singleton(this.element);
+        }
+
+        @Override
+        public ObjectListIterator<K> iterator() {
+            return this.listIterator();
+        }
+
+        @Override
+        public ObjectSpliterator<K> spliterator() {
+            return ObjectSpliterators.singleton(this.element);
+        }
+
+        @Override
+        public ObjectListIterator<K> listIterator(int i2) {
+            if (i2 > 1 || i2 < 0) {
+                throw new IndexOutOfBoundsException();
+            }
+            ListIterator l = this.listIterator();
+            if (i2 == 1) {
+                l.next();
+            }
+            return l;
+        }
+
+        @Override
+        public ReferenceList<K> subList(int from, int to) {
+            this.ensureIndex(from);
+            this.ensureIndex(to);
+            if (from > to) {
+                throw new IndexOutOfBoundsException("Start index (" + from + ") is greater than end index (" + to + ")");
+            }
+            if (from != 0 || to != 1) {
+                return EMPTY_LIST;
+            }
+            return this;
+        }
+
+        @Override
+        public void forEach(Consumer<? super K> action) {
+            action.accept(this.element);
+        }
+
+        @Override
+        public boolean addAll(int i2, Collection<? extends K> c2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public boolean addAll(Collection<? extends K> c2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public boolean removeAll(Collection<?> c2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public boolean retainAll(Collection<?> c2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public boolean removeIf(Predicate<? super K> filter2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public void replaceAll(UnaryOperator<K> operator) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public void sort(Comparator<? super K> comparator) {
+        }
+
+        @Override
+        public void unstableSort(Comparator<? super K> comparator) {
+        }
+
+        @Override
+        public void getElements(int from, Object[] a2, int offset, int length) {
+            if (offset < 0) {
+                throw new ArrayIndexOutOfBoundsException("Offset (" + offset + ") is negative");
+            }
+            if (offset + length > a2.length) {
+                throw new ArrayIndexOutOfBoundsException("End index (" + (offset + length) + ") is greater than array length (" + a2.length + ")");
+            }
+            if (from + length > this.size()) {
+                throw new IndexOutOfBoundsException("End index (" + (from + length) + ") is greater than list size (" + this.size() + ")");
+            }
+            if (length <= 0) {
+                return;
+            }
+            a2[offset] = this.element;
+        }
+
+        @Override
+        public void removeElements(int from, int to) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public void addElements(int index, K[] a2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public void addElements(int index, K[] a2, int offset, int length) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public void setElements(K[] a2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public void setElements(int index, K[] a2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public void setElements(int index, K[] a2, int offset, int length) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public int size() {
+            return 1;
+        }
+
+        @Override
+        public void size(int size) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        public void clear() {
+            throw new UnsupportedOperationException();
+        }
+
+        public Object clone() {
+            return this;
+        }
+    }
+
+    static abstract class ImmutableListBase<K>
+    extends AbstractReferenceList<K>
+    implements ReferenceList<K> {
+        ImmutableListBase() {
+        }
+
+        @Override
+        @Deprecated
+        public final void add(int index, K k) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        @Deprecated
+        public final boolean add(K k) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        @Deprecated
+        public final boolean addAll(Collection<? extends K> c2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        @Deprecated
+        public final boolean addAll(int index, Collection<? extends K> c2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        @Deprecated
+        public final K remove(int index) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        @Deprecated
+        public final boolean remove(Object k) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        @Deprecated
+        public final boolean removeAll(Collection<?> c2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        @Deprecated
+        public final boolean retainAll(Collection<?> c2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        @Deprecated
+        public final boolean removeIf(Predicate<? super K> c2) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        @Deprecated
+        public final void replaceAll(UnaryOperator<K> operator) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        @Deprecated
+        public final K set(int index, K k) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        @Deprecated
+        public final void clear() {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        @Deprecated
+        public final void size(int size) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        @Deprecated
+        public final void removeElements(int from, int to) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        @Deprecated
+        public final void addElements(int index, K[] a2, int offset, int length) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        @Deprecated
+        public final void setElements(int index, K[] a2, int offset, int length) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        @Deprecated
+        public final void sort(Comparator<? super K> comparator) {
+            throw new UnsupportedOperationException();
+        }
+
+        @Override
+        @Deprecated
+        public final void unstableSort(Comparator<? super K> comparator) {
+            throw new UnsupportedOperationException();
+        }
+    }
+}
+

@@ -1,0 +1,1490 @@
+Summary for som.jar
+Decompiled with CFR 0.152
+
+
+net.minecraft.entity.item.EntityArmorStand
+----------------------------
+
+interactAt(net.minecraft.entity.player.EntityPlayer net.minecraft.util.Vec3 )
+  Unable to fully structure code
+
+
+net.minecraft.util.HttpUtil
+----------------------------
+
+run()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 10[WHILELOOP]
+
+
+net.optifine.shaders.config.MacroProcessor
+----------------------------
+
+getMacroHeader(java.lang.String )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.event.async.GeneralKt
+----------------------------
+
+waitConditional(int kotlin.jvm.functions.Function1<? super java.lang.Integer, java.lang.Boolean> kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.command.commands.LocalSettingsCommand
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Extractable last case doesn't follow previous, and can't clone.
+tabComplete(java.lang.String[] )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+net.ccbluex.avocado.features.command.commands.LocalThemesCommand
+----------------------------
+
+tabComplete(java.lang.String[] )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+net.ccbluex.avocado.features.module.modules.combat.AutoArmor
+----------------------------
+
+equipFromHotbar(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+equipFromInventory(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+shouldOperate(boolean kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+click(int int int boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.combat.AutoProjectile
+----------------------------
+
+onUpdate$lambda$1(net.ccbluex.avocado.event.UpdateEvent )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.combat.AutoRod
+----------------------------
+
+getAllNearbyEnemies()
+  Unable to fully structure code
+onUpdate$lambda$5(net.ccbluex.avocado.event.UpdateEvent )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.combat.KillAura
+----------------------------
+
+updateHittable()
+  Unable to fully structure code
+checkIfAimingAtBox(net.minecraft.entity.Entity net.ccbluex.avocado.utils.rotation.Rotation net.minecraft.util.Vec3 kotlin.jvm.functions.Function0<kotlin.Unit> kotlin.jvm.functions.Function0<kotlin.Unit> )
+  Unable to fully structure code
+onTick$lambda$78(net.ccbluex.avocado.event.GameTickEvent )
+  Unable to fully structure code
+onRender3D$lambda$81(net.ccbluex.avocado.event.Render3DEvent )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.combat.TickBase
+----------------------------
+
+invoke(net.ccbluex.avocado.event.Event )
+  Ignored method signature, as it can't be verified against descriptor
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.combat.Velocity
+----------------------------
+
+getNearestEntityInRange(float )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.exploit.ServerCrasher
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.exploit.Teleport
+----------------------------
+
+onRender3D$lambda$4(net.ccbluex.avocado.event.Render3DEvent )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.misc.AnticheatDetector
+----------------------------
+
+analyzeActionNumbers()
+  Could not resolve type clashes
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.misc.AutoAccount
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.misc.PacketDebugger
+----------------------------
+
+onPacket$lambda$1(net.ccbluex.avocado.event.PacketEvent )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.movement.Fly
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.movement.LiquidWalk
+----------------------------
+
+onUpdate$lambda$2(net.ccbluex.avocado.event.UpdateEvent )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.movement.NoSlow
+----------------------------
+
+onMotion$lambda$3(net.ccbluex.avocado.event.MotionEvent )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.movement.SafeWalk
+----------------------------
+
+onMove$lambda$0(net.ccbluex.avocado.event.MoveEvent )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.movement.Sprint
+----------------------------
+
+shouldStopSprinting(net.minecraft.util.MovementInput boolean )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.movement.Step
+----------------------------
+
+onStepConfirm$lambda$4(net.ccbluex.avocado.event.StepConfirmEvent )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.player.AutoRespawn
+----------------------------
+
+onUpdate$lambda$0(net.ccbluex.avocado.event.UpdateEvent )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.player.InventoryCleaner
+----------------------------
+
+shouldOperate(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+mergeStacks(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+repairEquipment(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+sortHotbar(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+dropGarbage(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+click(int int int boolean int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+hasBestParameters(net.minecraft.item.ItemStack java.util.List<net.minecraft.item.ItemStack> java.util.Map<net.minecraft.item.ItemStack, ? extends net.minecraft.entity.item.EntityItem> kotlin.jvm.functions.Function1<? super net.minecraft.item.ItemStack, java.lang.Float> )
+  Unable to fully structure code
+sortHotbar$searchAndSort(kotlin.jvm.functions.Function1<? super net.minecraft.item.Item, java.lang.Boolean> net.minecraft.item.Item net.minecraft.item.ItemStack java.util.List<net.minecraft.item.ItemStack> int boolean kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.player.PotionSpoof
+----------------------------
+
+onDisable()
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.render.BedProtectionESP
+----------------------------
+
+getBlocksToRender(net.minecraft.block.Block int boolean boolean int )
+  Could not resolve type clashes
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.render.Breadcrumbs
+----------------------------
+
+onRender3D$lambda$4(net.ccbluex.avocado.event.Render3DEvent )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+net.ccbluex.avocado.features.module.modules.render.ItemESP
+----------------------------
+
+onRender3D$lambda$16(net.ccbluex.avocado.event.Render3DEvent )
+  Unable to fully structure code
+onRender2D$lambda$17(net.ccbluex.avocado.event.Render2DEvent )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.world.ChestStealer
+----------------------------
+
+shouldOperate(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+stealFromChest(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.features.module.modules.world.scaffolds.Scaffold
+----------------------------
+
+generateGodBridgeRotations(int )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.ui.client.altmanager.GuiAltManager
+----------------------------
+
+actionPerformed(net.minecraft.client.gui.GuiButton )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.ui.client.clickgui.style.styles.AvocadoStyle
+----------------------------
+
+drawModuleElementAndClick(int int net.ccbluex.avocado.ui.client.clickgui.elements.ModuleElement java.lang.Integer )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.ui.client.clickgui.style.styles.BlackStyle
+----------------------------
+
+drawModuleElementAndClick(int int net.ccbluex.avocado.ui.client.clickgui.elements.ModuleElement java.lang.Integer )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.ui.client.clickgui.style.styles.NullStyle
+----------------------------
+
+drawModuleElementAndClick(int int net.ccbluex.avocado.ui.client.clickgui.elements.ModuleElement java.lang.Integer )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.ui.client.clickgui.style.styles.SlowlyStyle
+----------------------------
+
+drawModuleElementAndClick(int int net.ccbluex.avocado.ui.client.clickgui.elements.ModuleElement java.lang.Integer )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.ui.client.fontmanager.GuiFontManager
+----------------------------
+
+drawScreen(int int float )
+  Unable to fully structure code
+actionPerformed(net.minecraft.client.gui.GuiButton )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.ui.client.hud.designer.EditorPanel
+----------------------------
+
+drawSelection(int int )
+  Unable to fully structure code
+drawEditor(int int )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.ui.client.hud.element.elements.Arraylist
+----------------------------
+
+drawElement()
+  Could not resolve type clashes
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.ui.client.hud.element.elements.ScoreboardElement
+----------------------------
+
+drawElement()
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.ui.client.hud.element.elements.Text
+----------------------------
+
+getReplacement(java.lang.String )
+  WARNING - bad return control flow
+drawElement()
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.ui.client.tools.GuiPortScanner
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.utils.attack.CooldownHelper
+----------------------------
+
+updateGenericAttackSpeed(net.minecraft.item.ItemStack )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.utils.block.PlaceInfo
+----------------------------
+
+get(net.minecraft.util.BlockPos )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.utils.client.EntityLookup
+----------------------------
+
+onUpdate$lambda$2(net.ccbluex.avocado.utils.client.EntityLookup net.ccbluex.avocado.event.UpdateEvent )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.utils.client.PacketUtils
+----------------------------
+
+invoke(net.ccbluex.avocado.event.Event )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+net.ccbluex.avocado.utils.extensions.MathExtensionsKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.utils.inventory.ArmorComparator
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.utils.inventory.InventoryManager
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.utils.inventory.InventoryUtils
+----------------------------
+
+findBlockInHotbar()
+  Unable to fully structure code
+findLargestBlockStackInHotbar()
+  Unable to fully structure code
+findBlockStackInHotbarGreaterThan(int )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.utils.io.Downloader
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+net.ccbluex.avocado.utils.kotlin.CollectionExtensionKt
+----------------------------
+
+swap(java.util.List<T> int int )
+  Unable to fully structure code
+
+
+org.objectweb.asm.ClassReader
+----------------------------
+
+accept(org.objectweb.asm.ClassVisitor org.objectweb.asm.Attribute[] int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+jdk.nashorn.internal.runtime.regexp.joni.Analyser
+----------------------------
+
+setupTree(jdk.nashorn.internal.runtime.regexp.joni.ast.Node int )
+  Unable to fully structure code
+
+
+jdk.nashorn.internal.runtime.Source
+----------------------------
+
+readBytes(java.io.InputStream )
+  Loose catch block
+
+
+com.viaversion.viarewind.protocol.v1_9to1_8.storage.WindowTracker
+----------------------------
+
+getBrewingItems(short )
+  Exception : java.lang.UnsupportedOperationException
+
+
+com.viaversion.viaversion.libs.fastutil.io.FastBufferedInputStream
+----------------------------
+
+readLine(byte[] int int java.util.EnumSet<com.viaversion.viaversion.libs.fastutil.io.FastBufferedInputStream$LineTerminator> )
+  Unable to fully structure code
+
+
+com.viaversion.viaversion.libs.gson.internal.GsonTypes
+----------------------------
+
+resolve(java.lang.reflect.Type java.lang.Class<?> java.lang.reflect.Type java.util.Map<java.lang.reflect.TypeVariable<?>, java.lang.reflect.Type> )
+  Unable to fully structure code
+
+
+com.viaversion.viaversion.libs.mcstructs.snbt.impl.v1_7.SNbtDeserializer_v1_7
+----------------------------
+
+parsePrimitive(java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[TRYBLOCK], 3[CATCHBLOCK]], but top level block is 2[TRYBLOCK]
+
+
+lombok.launch.ShadowClassLoader
+----------------------------
+
+isPartOfShadowSuffixJarBased(java.lang.String java.lang.String )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 12[DOLOOP]
+
+
+kotlinx.coroutines.test.TestBuildersKt__TestBuildersKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+runTestCoroutineLegacy-SYHnMyU(kotlinx.coroutines.CoroutineScope T long kotlin.jvm.functions.Function1<? super T, ? extends java.lang.Throwable> kotlin.jvm.functions.Function2<? super T, ? super kotlin.coroutines.Continuation<? super kotlin.Unit>, ? extends java.lang.Object> kotlin.jvm.functions.Function0<? extends java.util.List<? extends java.lang.Throwable>> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.test.TestCoroutineDispatcher
+----------------------------
+
+pauseDispatcher(kotlin.jvm.functions.Function1<? super kotlin.coroutines.Continuation<? super kotlin.Unit>, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.AwaitKt
+----------------------------
+
+joinAll(kotlinx.coroutines.Job[] kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+joinAll(java.util.Collection<? extends kotlinx.coroutines.Job> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.DebugKt
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+kotlinx.coroutines.DelayKt
+----------------------------
+
+awaitCancellation(kotlin.coroutines.Continuation<?> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.JobSupport
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.TimeoutKt
+----------------------------
+
+withTimeoutOrNull(long kotlin.jvm.functions.Function2<? super kotlinx.coroutines.CoroutineScope, ? super kotlin.coroutines.Continuation<? super T>, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super T> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.YieldKt
+----------------------------
+
+yield(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.channels.BroadcastChannelImpl
+----------------------------
+
+send(E kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.channels.BroadcastKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.channels.BufferedChannel
+----------------------------
+
+receiveCatching-JP2dKIU$suspendImpl(kotlinx.coroutines.channels.BufferedChannel<E> kotlin.coroutines.Continuation<? super kotlinx.coroutines.channels.ChannelResult<? extends E>> )
+  Unable to fully structure code
+receiveCatchingOnNoWaiterSuspend-GKJJFZk(kotlinx.coroutines.channels.ChannelSegment<E> int long kotlin.coroutines.Continuation<? super kotlinx.coroutines.channels.ChannelResult<? extends E>> )
+  Unable to fully structure code
+cancelSuspendedReceiveRequests(kotlinx.coroutines.channels.ChannelSegment<E> long )
+  Unable to fully structure code
+checkSegmentStructureInvariants()
+  Unable to fully structure code
+
+
+kotlinx.coroutines.channels.ChannelIterator
+----------------------------
+
+next(kotlinx.coroutines.channels.ChannelIterator kotlin.coroutines.Continuation )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.channels.ChannelsKt__ChannelsKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.channels.ChannelsKt__Channels_commonKt
+----------------------------
+
+consumeEach(kotlinx.coroutines.channels.ReceiveChannel<? extends E> kotlin.jvm.functions.Function1<? super E, kotlin.Unit> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+toList(kotlinx.coroutines.channels.ReceiveChannel<? extends E> kotlin.coroutines.Continuation<? super java.util.List<? extends E>> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.channels.ChannelsKt__DeprecatedKt
+----------------------------
+
+consumeEach(kotlinx.coroutines.channels.BroadcastChannel<E> kotlin.jvm.functions.Function1<? super E, kotlin.Unit> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+elementAt(kotlinx.coroutines.channels.ReceiveChannel int kotlin.coroutines.Continuation )
+  Unable to fully structure code
+elementAtOrNull(kotlinx.coroutines.channels.ReceiveChannel int kotlin.coroutines.Continuation )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 12[DOLOOP]
+first(kotlinx.coroutines.channels.ReceiveChannel kotlin.coroutines.Continuation )
+  Unable to fully structure code
+firstOrNull(kotlinx.coroutines.channels.ReceiveChannel kotlin.coroutines.Continuation )
+  Unable to fully structure code
+indexOf(kotlinx.coroutines.channels.ReceiveChannel java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+last(kotlinx.coroutines.channels.ReceiveChannel kotlin.coroutines.Continuation )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 11[UNCONDITIONALDOLOOP]
+lastIndexOf(kotlinx.coroutines.channels.ReceiveChannel java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+lastOrNull(kotlinx.coroutines.channels.ReceiveChannel kotlin.coroutines.Continuation )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [2[TRYBLOCK]], but top level block is 12[UNCONDITIONALDOLOOP]
+single(kotlinx.coroutines.channels.ReceiveChannel kotlin.coroutines.Continuation )
+  Unable to fully structure code
+singleOrNull(kotlinx.coroutines.channels.ReceiveChannel kotlin.coroutines.Continuation )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+filterNotNullTo(kotlinx.coroutines.channels.ReceiveChannel java.util.Collection kotlin.coroutines.Continuation )
+  Unable to fully structure code
+filterNotNullTo(kotlinx.coroutines.channels.ReceiveChannel kotlinx.coroutines.channels.SendChannel kotlin.coroutines.Continuation )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[TRYBLOCK]], but top level block is 11[UNCONDITIONALDOLOOP]
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+toChannel(kotlinx.coroutines.channels.ReceiveChannel<? extends E> C kotlin.coroutines.Continuation<? super C> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[TRYBLOCK]], but top level block is 11[UNCONDITIONALDOLOOP]
+toCollection(kotlinx.coroutines.channels.ReceiveChannel<? extends E> C kotlin.coroutines.Continuation<? super C> )
+  Unable to fully structure code
+toMap(kotlinx.coroutines.channels.ReceiveChannel<? extends kotlin.Pair<? extends K, ? extends V>> M kotlin.coroutines.Continuation<? super M> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[TRYBLOCK]], but top level block is 13[UNCONDITIONALDOLOOP]
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+any(kotlinx.coroutines.channels.ReceiveChannel kotlin.coroutines.Continuation )
+  Unable to fully structure code
+count(kotlinx.coroutines.channels.ReceiveChannel kotlin.coroutines.Continuation )
+  Unable to fully structure code
+maxWith(kotlinx.coroutines.channels.ReceiveChannel java.util.Comparator kotlin.coroutines.Continuation )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [2[TRYBLOCK]], but top level block is 12[UNCONDITIONALDOLOOP]
+minWith(kotlinx.coroutines.channels.ReceiveChannel java.util.Comparator kotlin.coroutines.Continuation )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [2[TRYBLOCK]], but top level block is 12[UNCONDITIONALDOLOOP]
+none(kotlinx.coroutines.channels.ReceiveChannel kotlin.coroutines.Continuation )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[TRYBLOCK]], but top level block is 13[UNCONDITIONALDOLOOP]
+
+
+kotlinx.coroutines.channels.ProduceKt
+----------------------------
+
+awaitClose(kotlinx.coroutines.channels.ProducerScope<?> kotlin.jvm.functions.Function0<kotlin.Unit> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.channels.ReceiveChannel
+----------------------------
+
+receiveOrNull(kotlinx.coroutines.channels.ReceiveChannel<? extends E> kotlin.coroutines.Continuation<? super E> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.channels.TickerChannelsKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[CASE]], but top level block is 5[SWITCH]
+fixedPeriodTicker(long long kotlinx.coroutines.channels.SendChannel<? super kotlin.Unit> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+fixedDelayTicker(long long kotlinx.coroutines.channels.SendChannel<? super kotlin.Unit> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.debug.internal.DebugCoroutineInfoImpl
+----------------------------
+
+yieldFrames(kotlin.sequences.SequenceScope<? super java.lang.StackTraceElement> kotlin.coroutines.jvm.internal.CoroutineStackFrame kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.AbstractFlow
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.CallbackFlowBuilder
+----------------------------
+
+collectTo(kotlinx.coroutines.channels.ProducerScope<? super T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.CancellableFlowImpl
+----------------------------
+
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.DistinctFlowImpl
+----------------------------
+
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.FlowKt__BuildersKt
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector<? super java.lang.Integer> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector<? super java.lang.Long> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector<? super java.lang.Integer> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector<? super java.lang.Long> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.FlowKt__ChannelsKt
+----------------------------
+
+emitAllImpl$FlowKt__ChannelsKt(kotlinx.coroutines.flow.FlowCollector<? super T> kotlinx.coroutines.channels.ReceiveChannel<? extends T> boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.FlowKt__CollectionKt
+----------------------------
+
+toCollection(kotlinx.coroutines.flow.Flow<? extends T> C kotlin.coroutines.Continuation<? super C> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.FlowKt__CountKt
+----------------------------
+
+count(kotlinx.coroutines.flow.Flow<? extends T> kotlin.coroutines.Continuation<? super java.lang.Integer> )
+  Unable to fully structure code
+count(kotlinx.coroutines.flow.Flow<? extends T> kotlin.jvm.functions.Function2<? super T, ? super kotlin.coroutines.Continuation<? super java.lang.Boolean>, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super java.lang.Integer> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.FlowKt__DelayKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.FlowKt__EmittersKt
+----------------------------
+
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSafely$FlowKt__EmittersKt(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.jvm.functions.Function3<? super kotlinx.coroutines.flow.FlowCollector<? super T>, ? super java.lang.Throwable, ? super kotlin.coroutines.Continuation<? super kotlin.Unit>, ? extends java.lang.Object> java.lang.Throwable kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.FlowKt__ErrorsKt
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+catchImpl(kotlinx.coroutines.flow.Flow<? extends T> kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<? super java.lang.Throwable> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.FlowKt__LimitKt
+----------------------------
+
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+emitAbort$FlowKt__LimitKt(kotlinx.coroutines.flow.FlowCollector<? super T> T java.lang.Object kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+collectWhile(kotlinx.coroutines.flow.Flow<? extends T> kotlin.jvm.functions.Function2<? super T, ? super kotlin.coroutines.Continuation<? super java.lang.Boolean>, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.FlowKt__MergeKt
+----------------------------
+
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+emit(kotlinx.coroutines.flow.Flow<? extends T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.FlowKt__MigrationKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.FlowKt__ReduceKt
+----------------------------
+
+reduce(kotlinx.coroutines.flow.Flow<? extends T> kotlin.jvm.functions.Function3<? super S, ? super T, ? super kotlin.coroutines.Continuation<? super S>, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super S> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+fold(kotlinx.coroutines.flow.Flow<? extends T> R kotlin.jvm.functions.Function3<? super R, ? super T, ? super kotlin.coroutines.Continuation<? super R>, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super R> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+single(kotlinx.coroutines.flow.Flow<? extends T> kotlin.coroutines.Continuation<? super T> )
+  Unable to fully structure code
+singleOrNull(kotlinx.coroutines.flow.Flow<? extends T> kotlin.coroutines.Continuation<? super T> )
+  Unable to fully structure code
+first(kotlinx.coroutines.flow.Flow<? extends T> kotlin.coroutines.Continuation<? super T> )
+  Unable to fully structure code
+first(kotlinx.coroutines.flow.Flow<? extends T> kotlin.jvm.functions.Function2<? super T, ? super kotlin.coroutines.Continuation<? super java.lang.Boolean>, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super T> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+firstOrNull(kotlinx.coroutines.flow.Flow<? extends T> kotlin.coroutines.Continuation<? super T> )
+  Unable to fully structure code
+firstOrNull(kotlinx.coroutines.flow.Flow<? extends T> kotlin.jvm.functions.Function2<? super T, ? super kotlin.coroutines.Continuation<? super java.lang.Boolean>, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super T> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+last(kotlinx.coroutines.flow.Flow<? extends T> kotlin.coroutines.Continuation<? super T> )
+  Unable to fully structure code
+lastOrNull(kotlinx.coroutines.flow.Flow<? extends T> kotlin.coroutines.Continuation<? super T> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.FlowKt__ShareKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[CASE]], but top level block is 4[SWITCH]
+
+
+kotlinx.coroutines.flow.FlowKt__TransformKt
+----------------------------
+
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector<? super R> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.FlowKt__ZipKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.SharedFlowImpl
+----------------------------
+
+collect$suspendImpl(kotlinx.coroutines.flow.SharedFlowImpl<T> kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<?> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 11[UNCONDITIONALDOLOOP]
+
+
+kotlinx.coroutines.flow.StartedLazily
+----------------------------
+
+emit(int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.StartedWhileSubscribed
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.StateFlowImpl
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<?> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 11[UNCONDITIONALDOLOOP]
+
+
+kotlinx.coroutines.flow.SubscribedFlowCollector
+----------------------------
+
+onSubscription(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.SubscribedSharedFlow
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<?> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.internal.ChannelFlowMerge
+----------------------------
+
+emit(kotlinx.coroutines.flow.Flow<? extends T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.internal.ChannelFlowTransformLatest
+----------------------------
+
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.flow.internal.CombineKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+emit(T kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+emit(T2 kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+emit(T1 kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.internal.FastServiceLoader
+----------------------------
+
+parse(java.net.URL )
+  Loose catch block
+
+
+kotlinx.coroutines.internal.LockFreeTaskQueueCore
+----------------------------
+
+removeFirstOrNull()
+  Unable to fully structure code
+
+
+kotlinx.coroutines.internal.ThreadSafeHeap
+----------------------------
+
+removeAtImpl(int )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.selects.SelectBuilderImpl
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.selects.SelectImplementation
+----------------------------
+
+doSelectSuspend(kotlin.coroutines.Continuation<? super R> )
+  Unable to fully structure code
+waitUntilSelected(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+processResultAndInvokeBlockRecoveringException(kotlinx.coroutines.selects.SelectImplementation$ClauseData java.lang.Object kotlin.coroutines.Continuation<? super R> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.selects.UnbiasedSelectBuilderImpl
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.selects.WhileSelectKt
+----------------------------
+
+whileSelect(kotlin.jvm.functions.Function1<? super kotlinx.coroutines.selects.SelectBuilder<? super java.lang.Boolean>, kotlin.Unit> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.stream.StreamFlow
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector<? super T> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.sync.MutexKt
+----------------------------
+
+withLock(kotlinx.coroutines.sync.Mutex java.lang.Object kotlin.jvm.functions.Function0<? extends T> kotlin.coroutines.Continuation<? super T> )
+  Unable to fully structure code
+
+
+kotlinx.coroutines.sync.SemaphoreKt
+----------------------------
+
+withPermit(kotlinx.coroutines.sync.Semaphore kotlin.jvm.functions.Function0<? extends T> kotlin.coroutines.Continuation<? super T> )
+  Unable to fully structure code
+
+
+kotlin.KotlinVersion
+----------------------------
+
+versionOf(int int int )
+  Unable to fully structure code
+
+
+kotlin.collections.SlidingWindowKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+kotlin.internal.PlatformImplementations
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+kotlin.jvm.JvmClassMappingKt
+----------------------------
+
+getJavaObjectType(kotlin.reflect.KClass<T> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+kotlin.random.Random
+----------------------------
+
+nextBytes(byte[] int int )
+  Unable to fully structure code
+
+
+kotlin.sequences.SequencesKt__SequencesKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+kotlin.sequences.SequencesKt___SequencesKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+kotlin.text.DelimitedRangesSequence
+----------------------------
+
+calcNext()
+  Unable to fully structure code
+
+
+kotlin.text.Regex
+----------------------------
+
+invoke(java.lang.Enum )
+  Ignored method signature, as it can't be verified against descriptor
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+kotlin.io.path.PathTreeWalk
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+io.netty.handler.codec.MessageToMessageEncoder
+----------------------------
+
+write(io.netty.channel.ChannelHandlerContext java.lang.Object io.netty.channel.ChannelPromise )
+  Loose catch block
+
+
+io.netty.handler.codec.compression.SnappyFramedDecoder
+----------------------------
+
+decode(io.netty.channel.ChannelHandlerContext io.netty.buffer.ByteBuf java.util.List<java.lang.Object> )
+  Unable to fully structure code
+
+
+io.netty.handler.codec.ByteToMessageDecoder
+----------------------------
+
+channelRead(io.netty.channel.ChannelHandlerContext java.lang.Object )
+  Loose catch block
+
+
+io.netty.channel.epoll.EpollDatagramChannel
+----------------------------
+
+epollInReady()
+  Unable to fully structure code
+
+
+io.netty.util.concurrent.DefaultPromise
+----------------------------
+
+await0(long boolean )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [0[TRYBLOCK]], but top level block is 10[MONITOR]
+
+
+io.netty.util.NetUtil
+----------------------------
+
+<clinit>()
+  Unable to fully structure code
+
+
+io.netty.util.internal.ThreadLocalRandom
+----------------------------
+
+getInitialSeedUniquifier()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [2[DOLOOP]], but top level block is 0[TRYBLOCK]
+
+
+io.netty.util.internal.chmv8.ForkJoinPool
+----------------------------
+
+tryHelpStealer(io.netty.util.internal.chmv8.ForkJoinPool$WorkQueue io.netty.util.internal.chmv8.ForkJoinTask<?> )
+  Unable to fully structure code
+tryTerminate(boolean boolean )
+  Unable to fully structure code
+
+
+org.lwjgl.opengl.LinuxCanvasImplementation
+----------------------------
+
+findVisualIDFromFormat(int org.lwjgl.opengl.PixelFormat )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+
+
+org.lwjgl.opengl.LinuxDisplay
+----------------------------
+
+getGammaRampLength()
+  Loose catch block
+
+
+com.ibm.icu.text.DecimalFormat
+----------------------------
+
+expandAffix(java.lang.String java.lang.String java.lang.StringBuffer boolean )
+  Unable to fully structure code
+applyPatternWithoutExpandAffix(java.lang.String boolean )
+  Unable to fully structure code
+
+
+com.ibm.icu.text.UnicodeSet
+----------------------------
+
+applyPropertyAlias(java.lang.String java.lang.String com.ibm.icu.text.SymbolTable )
+  Unable to fully structure code
+
+
+org.apache.pdfbox.filter.JPXFilter
+----------------------------
+
+readJPX(java.io.InputStream org.apache.pdfbox.filter.DecodeOptions org.apache.pdfbox.filter.DecodeResult )
+  Loose catch block
+
+
+org.apache.pdfbox.pdfparser.COSParser
+----------------------------
+
+parseXrefTable(long )
+  Unable to fully structure code
+
+
+org.apache.pdfbox.pdmodel.graphics.image.JPEGFactory
+----------------------------
+
+retrieveDimensions(java.io.ByteArrayInputStream )
+  Loose catch block
+encodeImageToJPEGStream(java.awt.image.BufferedImage float int )
+  Loose catch block
+
+
+org.apache.pdfbox.util.Version
+----------------------------
+
+getVersion()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+
+
+org.apache.pdfbox.io.IOUtils
+----------------------------
+
+unmapper()
+  Loose catch block
+
+
+org.apache.commons.compress.archivers.ArchiveStreamFactory
+----------------------------
+
+createArchiveInputStream(java.io.InputStream )
+  Loose catch block
+
+
+org.apache.commons.compress.compressors.bzip2.BlockSort
+----------------------------
+
+fallbackSort(int[] byte[] int )
+  Unable to fully structure code
+
+
+org.apache.logging.log4j.core.config.plugins.ResolverUtil
+----------------------------
+
+loadImplementationsInJar(org.apache.logging.log4j.core.config.plugins.ResolverUtil$Test java.lang.String java.io.File )
+  Loose catch block
+
+
+org.apache.logging.log4j.core.net.ssl.TrustStoreConfiguration
+----------------------------
+
+load()
+  Loose catch block
+
+
+com.google.common.util.concurrent.Futures
+----------------------------
+
+setOneValue(int java.util.concurrent.Future<? extends V> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+run()
+  Loose catch block
+
+
+com.google.common.util.concurrent.Monitor
+----------------------------
+
+enterWhenUninterruptibly(com.google.common.util.concurrent.Monitor$Guard long java.util.concurrent.TimeUnit )
+  Loose catch block
+
+
+org.apache.commons.lang3.text.ExtendedMessageFormat
+----------------------------
+
+readArgumentIndex(java.lang.String java.text.ParsePosition )
+  Unable to fully structure code
+
+
+org.apache.commons.io.filefilter.MagicNumberFileFilter
+----------------------------
+
+accept(java.io.File )
+  Loose catch block
+
+
+com.jcraft.jorbis.Drft
+----------------------------
+
+dradfg(int int int int float[] float[] float[] float[] float[] float[] int )
+  Unable to fully structure code
+dradbg(int int int int float[] float[] float[] float[] float[] float[] int )
+  Unable to fully structure code
+
+
+paulscode.sound.codecs.CodecJOrbis
+----------------------------
+
+readBytes()
+  Unable to fully structure code
+
+
+com.jagrosh.discordipc.IPCClient
+----------------------------
+
+lambda$startReading$0()
+  Unable to fully structure code
+
+
+okhttp3.Cookie
+----------------------------
+
+dateCharacterOffset(java.lang.String int int boolean )
+  Unable to fully structure code
+
+
+okhttp3.internal._HeadersCommonKt
+----------------------------
+
+headersCheckValue(java.lang.String java.lang.String )
+  Unable to fully structure code
+
+
+okhttp3.internal._UtilCommonKt
+----------------------------
+
+isCivilized(okio.FileSystem okio.Path )
+  Loose catch block
+
+
+okhttp3.internal.publicsuffix.PublicSuffixDatabase
+----------------------------
+
+readTheListUninterruptibly()
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [3[CATCHBLOCK]], but top level block is 2[TRYBLOCK]
+
+
+okio.PeekSource
+----------------------------
+
+read(okio.Buffer long )
+  Unable to fully structure code
+
+
+okio.Utf8
+----------------------------
+
+processUtf8CodePoints(byte[] int int kotlin.jvm.functions.Function1<? super java.lang.Integer, kotlin.Unit> )
+  Unable to fully structure code
+processUtf16Chars(byte[] int int kotlin.jvm.functions.Function1<? super java.lang.Character, kotlin.Unit> )
+  Unable to fully structure code
+
+
+okio.internal.-ByteString
+----------------------------
+
+codePointIndexToCharIndex(byte[] int )
+  Unable to fully structure code
+
+
+okio.internal.-FileSystem
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+collectRecursively(kotlin.sequences.SequenceScope<? super okio.Path> okio.FileSystem kotlin.collections.ArrayDeque<okio.Path> okio.Path boolean boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+okio.internal._Utf8Kt
+----------------------------
+
+commonToUtf8String(byte[] int int )
+  Unable to fully structure code
